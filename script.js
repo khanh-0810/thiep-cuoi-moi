@@ -46,7 +46,8 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 // NGÀY CƯỚI ĐẾM NGƯỢC
-const weddingDate = new Date('2026-12-20T11:00:00+07:00');
+// Đếm ngược tới 11:00 trưa ngày 01/12/2026 (giờ Việt Nam)
+const weddingDate = new Date('2026-12-01T11:00:00+07:00');
 const cover = document.getElementById('cover');
 const main = document.getElementById('main');
 const music = document.getElementById('music');
