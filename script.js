@@ -135,7 +135,7 @@ onSnapshot(q, (snapshot) => {
         return;
     }
 
-    wishes.slice(0, 15).forEach(item => {
+    wishes.forEach(item => {
         const div = document.createElement('div');
         div.className = 'wish-item';
         
